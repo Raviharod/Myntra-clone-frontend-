@@ -13,7 +13,7 @@ function FetchItem() {
     const signal = controller.signal;
 
     dispatch(fetchingStatusActions.markFetchingStarted());
-    fetch("http://localhost:8080/items", { signal })
+    fetch("https://myntra-clone-backend-rn6b.onrender.com", { signal })
       .then((res) => res.json())
       .then((item) => {
         dispatch(fetchingStatusActions.markFetchDone());
